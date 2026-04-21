@@ -97,7 +97,7 @@ HAL_TIM_PWM_Start_IT(&htim2,TIM_CHANNEL_1);
   while (1)
   {
     Car_Move(0,1000);
-    HAL_Delay(5000);
+    HAL_Delay(4000);
     Car_Move(1,100);
     HAL_Delay(5000);
     /* USER CODE END WHILE */
